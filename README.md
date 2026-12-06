@@ -1,13 +1,35 @@
-# Mirsub Khan
+<p align="center">
+  <img src="./assets/github-profile-banner.webp" width="100%" alt="Mirsub Khan, full-stack web developer">
+</p>
 
-I'm a full-stack web developer based in Karachi, Pakistan. I build web apps, developer tools, and AI-powered workflows. My web projects use TypeScript, React, Next.js, and Tailwind CSS.
+<p align="center">
+  I build web apps, developer tools, and AI workflows from Karachi, Pakistan.
+  <br>
+  <strong><a href="https://mkportfolio-dun.vercel.app/portfolio">Explore my work</a></strong>
+  &nbsp;·&nbsp;
+  <a href="https://mkportfolio-dun.vercel.app/contact">Get in touch</a>
+</p>
 
-[Portfolio](https://mkportfolio-dun.vercel.app) · [Get in touch](https://mkportfolio-dun.vercel.app/contact)
+## Selected work
 
-## Selected projects
+### Developer Portfolio
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| Developer Portfolio | Shows my projects and web development work in a Next.js site. | [Live site](https://mkportfolio-dun.vercel.app) · [Source](https://github.com/Terminator-stack/mkportfolio) |
-| CV Craft | Builds a résumé with a live preview as you edit. | [Live demo](https://cv-craft-rho.vercel.app/) |
-| FileX | Converts images and documents and includes PDF utilities. | [Live demo](https://fiile-x.vercel.app/) |
+My portfolio brings together live projects, services, and the source behind the site. Built with Next.js, TypeScript, and Tailwind CSS.
+
+[Visit the portfolio](https://mkportfolio-dun.vercel.app/) · [Explore the source](https://github.com/Terminator-stack/mkportfolio)
+
+### CV Craft
+
+Build a résumé and see the formatted document update as you edit your experience, education, and skills.
+
+[Try CV Craft](https://cv-craft-rho.vercel.app/)
+
+### FileX
+
+Convert images and documents, export PDF pages as images, and rotate pages from your browser.
+
+[Try FileX](https://fiile-x.vercel.app/)
+
+## Web stack
+
+TypeScript · React · Next.js · Tailwind CSS
