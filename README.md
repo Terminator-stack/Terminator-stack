@@ -1,41 +1,42 @@
+<h1 align="center">Mirsub Khan</h1>
+
 <p align="center">
-  <img src="./assets/github-profile-banner.webp" width="100%" alt="Mirsub Khan, full-stack web developer">
+  <strong>Full-stack Web Developer</strong> · Karachi, Pakistan
 </p>
 
 <p align="center">
-  I build web apps for AI-assisted research, personal productivity, and everyday file tasks.
-  <br>
-  Based in Karachi, Pakistan.
+  I build web apps and browser tools with clear interfaces and practical workflows.
 </p>
 
 <p align="center">
-  <strong><a href="https://mkportfolio-dun.vercel.app/portfolio">Explore my work</a></strong>
+  <code>TypeScript</code> · <code>React</code> · <code>Next.js</code> · <code>Tailwind CSS</code>
+</p>
+
+<p align="center">
+  <strong><a href="https://mkportfolio-dun.vercel.app/portfolio">Portfolio</a></strong>
   &nbsp;·&nbsp;
-  <a href="https://mkportfolio-dun.vercel.app/contact">Get in touch</a>
+  <a href="https://github.com/Terminator-stack?tab=repositories">Repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://mkportfolio-dun.vercel.app/contact">Contact</a>
 </p>
 
-## Selected work
+## Featured repository
 
-### INSTALeadFlow
+### [Developer Portfolio](https://github.com/Terminator-stack/mkportfolio)
 
-An AI-assisted research tool for finding and prioritizing Instagram prospects.
+A Next.js portfolio with a typed project catalog and a static route for each case study. Adding a project to the catalog adds its route at build time.
 
-[Read the INSTALeadFlow case study](https://mkportfolio-dun.vercel.app/portfolio/instaleadflow)
+```ts
+export function generateStaticParams() {
+  return PROJECTS.map((p) => ({ slug: p.slug }));
+}
+```
 
-### CV Craft
+[Live site](https://mkportfolio-dun.vercel.app/) · [View the route code](https://github.com/Terminator-stack/mkportfolio/blob/main/src/app/portfolio/%5Bslug%5D/page.tsx#L13-L15) · [Run it locally](https://github.com/Terminator-stack/mkportfolio#run-locally)
 
-Build a résumé and see the formatted document update as you edit your experience, education, and skills.
+## Browser projects
 
-[Try CV Craft](https://cv-craft-rho.vercel.app/) · [Read the CV Craft case study](https://mkportfolio-dun.vercel.app/portfolio/cv-craft)
-
-### FileX
-
-Convert images and documents, export PDF pages as images, and rotate pages in your browser.
-
-[Try FileX](https://fiile-x.vercel.app/) · [Read the FileX case study](https://mkportfolio-dun.vercel.app/portfolio/fiile-x)
-
-### Developer Portfolio
-
-The site behind these case studies, built with Next.js, React, TypeScript, and Tailwind CSS.
-
-[Visit the portfolio](https://mkportfolio-dun.vercel.app/) · [Explore the portfolio source](https://github.com/Terminator-stack/mkportfolio)
+| Project | What you can do |
+| --- | --- |
+| **[CV Craft](https://cv-craft-rho.vercel.app/)** | Build a résumé and preview it as you edit. [Case study](https://mkportfolio-dun.vercel.app/portfolio/cv-craft) |
+| **[FileX](https://fiile-x.vercel.app/)** | Convert files, rotate PDF pages, and export them as images. [Case study](https://mkportfolio-dun.vercel.app/portfolio/fiile-x) |
