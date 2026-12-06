@@ -1,11 +1,9 @@
-<h1 align="center">Mirsub Khan</h1>
+<h1 align="center">
+  <img src="./assets/terminal-header.webp" width="100%" alt="Mirsub Khan, full-stack web developer">
+</h1>
 
 <p align="center">
-  <strong>Full-stack Web Developer</strong> · Karachi, Pakistan
-</p>
-
-<p align="center">
-  I build web apps and browser tools with clear interfaces and practical workflows.
+  I build web apps and browser tools from Karachi, Pakistan.
 </p>
 
 <p align="center">
