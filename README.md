@@ -17,10 +17,6 @@
 
 ## 👋 About me
 
-<table>
-<tr>
-<td width="58%" valign="top">
-
 I’m **Mirsub**, a full-stack developer from **Karachi, Pakistan**. I design and ship complete products — from the database and auth layer to the last hover state.
 
 - 🚀 Shipped **9 projects** — SaaS apps, admin portals, storefronts and browser tools
@@ -30,8 +26,8 @@ I’m **Mirsub**, a full-stack developer from **Karachi, Pakistan**. I design an
 - 💬 Ask me about **Supabase, WebRTC, Electron and PDF tooling**
 - ⚡ Fun fact: my file converter never uploads a single byte
 
-</td>
-<td width="42%" valign="top">
+<details>
+<summary><b>🧑‍💻 mirsub.ts</b></summary>
 
 ```ts
 const mirsub = {
@@ -44,9 +40,7 @@ const mirsub = {
 };
 ```
 
-</td>
-</tr>
-</table>
+</details>
 
 ## 🛠️ Tech stack
 
@@ -132,7 +126,7 @@ Editorial skincare storefront with shop, ritual guide and journal pages — hand
 <a href="https://github.com/Terminator-stack?tab=overview"><img src="https://streak-stats.demolab.com/?user=Terminator-stack&theme=dark&hide_border=true&background=0D1117&ring=A3E635&fire=A3E635&currStreakLabel=A3E635" height="170" alt="GitHub streak"></a>
 <a href="https://github.com/Terminator-stack?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Terminator-stack&theme=github_dark" height="170" alt="GitHub stats"></a>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Terminator-stack&bg_color=0D1117&color=d9f99d&line=a3e635&point=ffffff&area=true&area_color=a3e635&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="Contribution activity graph">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Terminator-stack&theme=github_dark" width="100%" alt="Contribution details">
 
 </div>
 
